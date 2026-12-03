@@ -1,0 +1,60 @@
+:root { color-scheme: light; --ink:#202d35; --muted:#55646b; --link:#176773; --rule:#d8e3e3; }
+* {box-sizing:border-box}
+body {margin:0;color:var(--ink);background:#fff;font:1rem/1.67 "Source Sans 3","Helvetica Neue",Arial,sans-serif}
+a {color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover {color:#064452;text-decoration:underline}
+a:focus-visible,summary:focus-visible {outline:2px solid var(--link);outline-offset:4px}
+.layout {max-width:1120px; margin:0 auto; padding:64px 40px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(45px,7vw,100px)}
+aside {align-self:start;position:sticky;top:32px}
+.portrait {display:block;width:226px;max-width:100%;height:auto;border-radius:3px}
+h1,h2,h3 {font-family:"Source Serif 4",Georgia,serif;font-weight:normal;margin:0;line-height:1.22}
+h1 {font-size:2.45rem;letter-spacing:-.045em;margin-top:18px}
+.cn {margin:3px 0 18px;font-family:"Songti SC",serif;color:var(--muted);font-size:1.15rem;letter-spacing:.1em}
+.role {font-weight:550;margin-bottom:2px}
+.affil {margin-top:0;color:var(--muted);line-height:1.48}
+.school-name {display:flex;align-items:center;gap:.5rem}
+.school-mark {flex:none;display:block;width:1.65rem;height:1.65rem;object-fit:contain}
+.affil.school-name {margin-top:.35rem}
+.entry .school-name {margin-top:.35rem}
+.contacts,nav {display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.94rem}
+.contacts a,nav a,.paper a {text-decoration:none}
+.contacts a:hover,nav a:hover,.paper a:hover {text-decoration:underline}
+nav {border-bottom:1px solid var(--rule);padding:0 0 12px;margin-bottom:27px;gap:24px}
+nav a {color:var(--muted)}
+nav a[aria-current] {color:var(--link);font-weight:650}
+h2 {font-size:1.95rem;letter-spacing:-.035em}
+p {margin:12px 0}
+.intro {font-size:1.08rem;line-height:1.65}
+section + section {margin-top:34px}
+.paper {display:grid;grid-template-columns:clamp(118px,12vw,148px) minmax(0,1fr);gap:23px;align-items:center;padding:20px 0;border-bottom:1px solid var(--rule)}
+.paper figure {margin:0}
+.paper figure a {display:block;width:fit-content;max-width:100%;margin:auto;cursor:pointer}
+.paper img {display:block;width:auto;height:auto;max-width:100%;max-height:142px}
+h3 {font-size:1.23rem}
+.paper h3 a {color:var(--ink)}
+.authors,.venue,.place {font-size:.91rem;line-height:1.5;color:var(--muted);margin:5px 0}
+.venue {color:var(--link)}
+sup {font-size:.65em}
+.note {color:var(--muted);font-size:.83rem;margin:13px 0}
+.entry {margin:20px 0}
+.entry p {margin:2px 0}
+.pub-description {margin:4px 0 16px;color:var(--muted);font-size:.94rem}
+.pub-year-row {display:grid;grid-template-columns:3.15rem minmax(0,1fr);gap:1rem;border-bottom:1px solid var(--rule)}
+.pub-year {margin-top:20px;color:var(--muted);font-variant-numeric:tabular-nums}
+.publication-list .entry p {margin-top:.35rem}
+@media(max-width:760px){
+.pub-year-row {grid-template-columns:2.55rem minmax(0,1fr);gap:.6rem}
+.layout {padding:25px 22px 48px;display:block}
+aside {position:static;display:grid;grid-template-columns:105px minmax(0,1fr);column-gap:18px;align-items:start;margin:0 0 24px}
+.portrait {width:105px;grid-row:1/5}
+h1 {font-size:1.95rem;margin:0}
+.cn {font-size:.95rem;margin:1px 0 5px}
+.role,.affil {font-size:.9rem;margin:0}
+.contacts {grid-column:1/-1;margin-top:12px}
+nav {margin-bottom:20px;gap:18px}
+.paper img {max-height:110px}
+.paper {grid-template-columns:minmax(78px,27%) minmax(0,1fr);gap:13px;padding:16px 0}
+
+h2 {font-size:1.7rem}
+h3 {font-size:1.12rem}
+}
