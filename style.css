@@ -19,11 +19,11 @@ h1 {font-size:2.45rem;letter-spacing:-.045em;margin-top:18px}
 .contacts,nav {display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.94rem}
 .contacts a,nav a,.paper a {text-decoration:none}
 .contacts a:hover,nav a:hover,.paper a:hover {text-decoration:underline}
-nav {align-items:center;border-bottom:1px solid var(--rule);padding:0 0 12px;margin-bottom:27px;gap:24px}
+nav {font-size:1.0625rem;align-items:center;border-bottom:1px solid var(--rule);padding:0 0 12px;margin-bottom:27px;gap:24px}
 
 nav a {color:var(--muted)}
 nav a[aria-current] {color:var(--link);font-weight:650}
-h2 {font-size:1.95rem;letter-spacing:-.035em}
+h2 {font-size:1.4375rem;letter-spacing:-.02em}
 p {margin:12px 0}
 .intro {font-size:1.08rem;line-height:1.65}
 section + section {margin-top:34px}
@@ -56,7 +56,7 @@ nav {margin-bottom:20px;gap:18px}
 .paper img {max-height:110px}
 .paper {grid-template-columns:minmax(78px,27%) minmax(0,1fr);gap:13px;padding:16px 0}
 
-h2 {font-size:1.7rem}
+h2 {font-size:1.375rem}
 h3 {font-size:1.12rem}
 }
 @media(max-width:360px){
