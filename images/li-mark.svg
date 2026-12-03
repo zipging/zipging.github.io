@@ -6,7 +6,7 @@
   </style>
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path stroke-width="6.6" d="M25.5 17 7.4 48.4Q5.4 52 10.1 52H42"/>
-    <path stroke-width="6.2" d="m39.5 23.5 14.6 25.3q1.8 3.2 4.4 3.2"/>
+    <path stroke-width="6.2" d="M39.5 23.5 55.95 52"/>
   </g>
   <circle cx="32.3" cy="10.2" r="4.1" fill="currentColor"/>
 </svg>
