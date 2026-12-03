@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Li monogram</title>
-  <rect x="1" y="1" width="62" height="62" rx="12" fill="#184f59"/>
-  <path d="M12 13h7v34h31v7H12z" fill="#fff"/>
-  <path d="m27 28 5-5 19 19h-10z" fill="#a7ded9"/>
-  <circle cx="25.5" cy="19" r="4" fill="#a7ded9"/>
+  <title>Li</title>
+  <style>
+    :root { color: #343c38; }
+    @media (prefers-color-scheme: dark) { :root { color: #e7ede7; } }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="6.6" d="M25.5 17 7.4 48.4Q5.4 52 10.1 52H42"/>
+    <path stroke-width="6.2" d="m39.5 23.5 14.6 25.3q1.8 3.2 4.4 3.2"/>
+  </g>
+  <circle cx="32.3" cy="10.2" r="4.1" fill="currentColor"/>
 </svg>
