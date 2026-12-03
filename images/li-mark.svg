@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Li monogram</title>
+  <rect x="1" y="1" width="62" height="62" rx="12" fill="#184f59"/>
+  <path d="M12 13h7v34h31v7H12z" fill="#fff"/>
+  <path d="m27 28 5-5 19 19h-10z" fill="#a7ded9"/>
+  <circle cx="25.5" cy="19" r="4" fill="#a7ded9"/>
+</svg>

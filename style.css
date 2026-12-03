@@ -19,7 +19,8 @@ h1 {font-size:2.45rem;letter-spacing:-.045em;margin-top:18px}
 .contacts,nav {display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.94rem}
 .contacts a,nav a,.paper a {text-decoration:none}
 .contacts a:hover,nav a:hover,.paper a:hover {text-decoration:underline}
-nav {border-bottom:1px solid var(--rule);padding:0 0 12px;margin-bottom:27px;gap:24px}
+nav {align-items:center;border-bottom:1px solid var(--rule);padding:0 0 12px;margin-bottom:27px;gap:24px}
+.nav-monogram {margin-left:auto;display:block}
 nav a {color:var(--muted)}
 nav a[aria-current] {color:var(--link);font-weight:650}
 h2 {font-size:1.95rem;letter-spacing:-.035em}
@@ -57,4 +58,8 @@ nav {margin-bottom:20px;gap:18px}
 
 h2 {font-size:1.7rem}
 h3 {font-size:1.12rem}
+}
+@media(max-width:360px){
+  nav {column-gap:10px}
+  .nav-monogram {width:22px;height:22px}
 }
